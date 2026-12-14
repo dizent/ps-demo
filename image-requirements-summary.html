@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>项目图片素材需求分析</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        table {
+            min-width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #e2e8f0;
+            padding: 0.75rem 1rem;
+            text-align: left;
+        }
+        th {
+            background-color: #f8fafc;
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .image-type {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            margin-right: 6px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen">
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-6">
+            <h1 class="text-3xl font-bold text-center text-primary">项目图片素材需求分析</h1>
+            <p class="text-center text-gray-600 mt-2">详细列出每个页面中使用的图片素材格式和最佳尺寸要求</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <!-- 图片素材概览 -->
+        <section class="mb-16">
+            <div class="bg-white rounded-xl shadow-lg p-8 mb-12">
+                <h2 class="text-2xl font-bold mb-6 text-primary">图片素材概览</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="card bg-blue-50 p-6 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fa fa-picture-o text-blue-600 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-blue-800">本地图片</h3>
+                                <p class="text-blue-600">7个文件</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center"><span class="image-type bg-blue-500"></span>logo.jpg (Logo)</li>
+                            <li class="flex items-center"><span class="image-type bg-blue-500"></span>GK-750.jpg (产品)</li>
+                            <li class="flex items-center"><span class="image-type bg-blue-500"></span>GK-850.jpg (产品)</li>
+                            <li class="flex items-center"><span class="image-type bg-blue-500"></span>GK-880.jpg (产品)</li>
+                            <li class="flex items-center"><span class="image-type bg-blue-500"></span>GK-920.jpg (产品)</li>
+                            <li class="flex items-center"><span class="image-type bg-blue-500"></span>GK-A7.jpg (产品)</li>
+                            <li class="flex items-center"><span class="image-type bg-blue-500"></span>GK-A8.jpg (产品)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card bg-green-50 p-6 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fa fa-globe text-green-600 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-green-800">外部图片</h3>
+                                <p class="text-green-600">22个文件</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center"><span class="image-type bg-green-500"></span>背景图片 (4个)</li>
+                            <li class="flex items-center"><span class="image-type bg-green-500"></span>产品应用图片 (4个)</li>
+                            <li class="flex items-center"><span class="image-type bg-green-500"></span>公司环境图片 (4个)</li>
+                            <li class="flex items-center"><span class="image-type bg-green-500"></span>客户评价图片 (3个)</li>
+                            <li class="flex items-center"><span class="image-type bg-green-500"></span>合作客户标志 (5个)</li>
+                            <li class="flex items-center"><span class="image-type bg-green-500"></span>新闻图片 (3个)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card bg-purple-50 p-6 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fa fa-folder text-purple-600 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-purple-800">页面分布</h3>
+                                <p class="text-purple-600">4个页面</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center"><span class="image-type bg-purple-500"></span>index.html (28个图片)</li>
+                            <li class="flex items-center"><span class="image-type bg-purple-500"></span>privacy-policy.html (2个图片)</li>
+                            <li class="flex items-center"><span class="image-type bg-purple-500"></span>terms-of-service.html (2个图片)</li>
+                            <li class="flex items-center"><span class="image-type bg-purple-500"></span>sitemap.html (2个图片)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 详细需求表格 -->
+        <section class="mb-16">
+            <h2 class="text-2xl font-bold mb-8 text-center text-primary">图片素材详细需求表</h2>
+            
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>页面</th>
+                                <th>图片类型</th>
+                                <th>当前文件</th>
+                                <th>用途</th>
+                                <th>当前尺寸</th>
+                                <th>最佳尺寸</th>
+                                <th>格式</th>
+                                <th>备注</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Logo -->
+                            <tr>
+                                <td rowspan="1">所有页面</td>
+                                <td>Logo</td>
+                                <td>asset/logo.jpg</td>
+                                <td>品牌标识</td>
+                                <td>4725x4725px (当前实际尺寸)</td>
+                                <td>200x80px (横向)</td>
+                                <td>PNG (带透明背景)</td>
+                                <td>减少白色底色，横向展示，确保在深色背景上清晰可见</td>
+                            </tr>
+                            
+                            <!-- 产品图片 -->
+                            <tr>
+                                <td rowspan="6">index.html</td>
+                                <td>产品图片</td>
+                                <td>asset/GK-A8.jpg</td>
+                                <td>产品展示</td>
+                                <td>未指定 (当前实际尺寸)</td>
+                                <td>800x600px</td>
+                                <td>JPEG/PNG</td>
+                                <td>展示GK-A8 微米氮化铝导热硅脂产品外观</td>
+                            </tr>
+                            <tr>
+                                <td>产品图片</td>
+                                <td>asset/GK-A7.jpg</td>
+                                <td>产品展示</td>
+                                <td>未指定 (当前实际尺寸)</td>
+                                <td>800x600px</td>
+                                <td>JPEG/PNG</td>
+                                <td>展示GK-A7 微米氮化铝导热硅脂产品外观</td>
+                            </tr>
+                            <tr>
+                                <td>产品图片</td>
+                                <td>asset/GK-880.jpg</td>
+                                <td>产品展示</td>
+                                <td>未指定 (当前实际尺寸)</td>
+                                <td>800x600px</td>
+                                <td>JPEG/PNG</td>
+                                <td>展示GK-880 高性能导热硅脂产品外观</td>
+                            </tr>
+                            <tr>
+                                <td>产品图片</td>
+                                <td>asset/GK-850.jpg</td>
+                                <td>产品展示</td>
+                                <td>未指定 (当前实际尺寸)</td>
+                                <td>800x600px</td>
+                                <td>JPEG/PNG</td>
+                                <td>展示GK-850 标准灰色导热硅脂产品外观</td>
+                            </tr>
+                            <tr>
+                                <td>产品图片</td>
+                                <td>asset/GK-750.jpg</td>
+                                <td>产品展示</td>
+                                <td>未指定 (当前实际尺寸)</td>
+                                <td>800x600px</td>
+                                <td>JPEG/PNG</td>
+                                <td>展示GK-750 标准白色导热硅脂产品外观</td>
+                            </tr>
+                            <tr>
+                                <td>产品图片</td>
+                                <td>asset/GK-920.jpg</td>
+                                <td>产品展示</td>
+                                <td>未指定 (当前实际尺寸)</td>
+                                <td>800x600px</td>
+                                <td>JPEG/PNG</td>
+                                <td>展示GK-920 固化型单组份导热硅胶产品外观</td>
+                            </tr>
+                            
+                            <!-- 背景图片 -->
+                            <tr>
+                                <td>index.html</td>
+                                <td>背景图片</td>
+                                <td>picsum.photos/id/180/1920/1080</td>
+                                <td>首页横幅背景</td>
+                                <td>1920x1080px</td>
+                                <td>1920x1080px</td>
+                                <td>JPEG</td>
+                                <td>用于首页标题区域，带有渐变叠加层和40%不透明度</td>
+                            </tr>
+                            <tr>
+                                <td>privacy-policy.html</td>
+                                <td>背景图片</td>
+                                <td>picsum.photos/id/3/1920/1080</td>
+                                <td>页面标题背景</td>
+                                <td>1920x1080px</td>
+                                <td>1920x1080px</td>
+                                <td>JPEG</td>
+                                <td>用于隐私政策页面标题区域，带有渐变叠加层和20%不透明度</td>
+                            </tr>
+                            <tr>
+                                <td>terms-of-service.html</td>
+                                <td>背景图片</td>
+                                <td>picsum.photos/id/48/1920/1080</td>
+                                <td>页面标题背景</td>
+                                <td>1920x1080px</td>
+                                <td>1920x1080px</td>
+                                <td>JPEG</td>
+                                <td>用于服务条款页面标题区域，带有渐变叠加层和20%不透明度</td>
+                            </tr>
+                            <tr>
+                                <td>sitemap.html</td>
+                                <td>背景图片</td>
+                                <td>picsum.photos/id/30/1920/1080</td>
+                                <td>页面标题背景</td>
+                                <td>1920x1080px</td>
+                                <td>1920x1080px</td>
+                                <td>JPEG</td>
+                                <td>用于网站地图页面标题区域，带有渐变叠加层和20%不透明度</td>
+                            </tr>
+                            
+                            <!-- 应用领域图片 -->
+                            <tr>
+                                <td rowspan="4">index.html</td>
+                                <td>应用领域图片</td>
+                                <td>picsum.photos/id/160/600/800</td>
+                                <td>电子设备应用展示</td>
+                                <td>600x800px</td>
+                                <td>800x600px</td>
+                                <td>JPEG</td>
+                                <td>用于展示导热硅脂在电子设备中的应用场景</td>
+                            </tr>
+                            <tr>
+                                <td>应用领域图片</td>
+                                <td>picsum.photos/id/1071/600/800</td>
+                                <td>汽车电子应用展示</td>
+                                <td>600x800px</td>
+                                <td>800x600px</td>
+                                <td>JPEG</td>
+                                <td>用于展示导热硅脂在汽车电子中的应用场景</td>
+                            </tr>
+                            <tr>
+                                <td>应用领域图片</td>
+                                <td>picsum.photos/id/104/600/800</td>
+                                <td>LED照明应用展示</td>
+                                <td>600x800px</td>
+                                <td>800x600px</td>
+                                <td>JPEG</td>
+                                <td>用于展示导热硅脂在LED照明中的应用场景</td>
+                            </tr>
+                            <tr>
+                                <td>应用领域图片</td>
+                                <td>picsum.photos/id/163/600/800</td>
+                                <td>工业机械应用展示</td>
+                                <td>600x800px</td>
+                                <td>800x600px</td>
+                                <td>JPEG</td>
+                                <td>用于展示导热硅脂在工业机械中的应用场景</td>
+                            </tr>
+                            
+                            <!-- 公司环境图片 -->
+                            <tr>
+                                <td rowspan="4">index.html</td>
+                                <td>公司环境图片</td>
+                                <td>picsum.photos/id/180/600/400</td>
+                                <td>公司工厂展示</td>
+                                <td>600x400px</td>
+                                <td>800x600px</td>
+                                <td>JPEG</td>
+                                <td>用于展示公司工厂环境</td>
+                            </tr>
+                            <tr>
+                                <td>公司环境图片</td>
+                                <td>picsum.photos/id/116/600/400</td>
+                                <td>研发中心展示</td>
+                                <td>600x400px</td>
+                                <td>800x600px</td>
+                                <td>JPEG</td>
+                                <td>用于展示公司研发中心环境</td>
+                            </tr>
+                            <tr>
+                                <td>公司环境图片</td>
+                                <td>picsum.photos/id/177/600/400</td>
+                                <td>生产车间展示</td>
+                                <td>600x400px</td>
+                                <td>800x600px</td>
+                                <td>JPEG</td>
+                                <td>用于展示公司生产车间环境</td>
+                            </tr>
+                            <tr>
+                                <td>公司环境图片</td>
+                                <td>picsum.photos/id/169/600/400</td>
+                                <td>质检中心展示</td>
+                                <td>600x400px</td>
+                                <td>800x600px</td>
+                                <td>JPEG</td>
+                                <td>用于展示公司质检中心环境</td>
+                            </tr>
+                            
+                            <!-- 客户评价图片 -->
+                            <tr>
+                                <td rowspan="3">index.html</td>
+                                <td>客户Logo</td>
+                                <td>picsum.photos/id/1/100/100, etc.</td>
+                                <td>客户评价品牌展示</td>
+                                <td>100x100px</td>
+                                <td>200x80px</td>
+                                <td>PNG (带透明背景)</td>
+                                <td>用于客户评价部分的品牌展示</td>
+                            </tr>
+                            <tr>
+                                <td>客户代表头像</td>
+                                <td>picsum.photos/id/1005/100/100, etc.</td>
+                                <td>客户代表形象展示</td>
+                                <td>100x100px</td>
+                                <td>150x150px</td>
+                                <td>JPEG/PNG</td>
+                                <td>圆形裁剪，用于客户评价部分</td>
+                            </tr>
+                            <tr>
+                                <td>合作客户标志</td>
+                                <td>picsum.photos/id/4/200/80, etc.</td>
+                                <td>合作客户品牌展示</td>
+                                <td>200x80px</td>
+                                <td>200x80px</td>
+                                <td>PNG (带透明背景)</td>
+                                <td>横向设计，用于合作客户展示区域</td>
+                            </tr>
+                            
+                            <!-- 新闻图片 -->
+                            <tr>
+                                <td rowspan="3">index.html</td>
+                                <td>新闻图片</td>
+                                <td>picsum.photos/id/119/600/400, etc.</td>
+                                <td>新闻内容配图</td>
+                                <td>600x400px</td>
+                                <td>800x600px</td>
+                                <td>JPEG</td>
+                                <td>用于新闻资讯板块的内容配图</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 图片替换建议 -->
+        <section>
+            <h2 class="text-2xl font-bold mb-8 text-center text-primary">图片替换建议</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary">格式建议</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span><strong>Logo和客户标志：</strong>使用PNG格式以支持透明背景，确保在不同背景色下都能良好显示。</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span><strong>产品图片和环境照片：</strong>使用JPEG格式，在保持较高质量的同时获得较小的文件大小。</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span><strong>背景图片：</strong>使用JPEG格式，适当压缩以优化加载速度。</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary">优化建议</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <i class="fa fa-lightbulb-o text-yellow-500 mt-1 mr-2"></i>
+                            <span><strong>统一尺寸：</strong>保持相同类型图片的尺寸一致性，有助于网站整体视觉协调。</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-lightbulb-o text-yellow-500 mt-1 mr-2"></i>
+                            <span><strong>压缩图片：</strong>在保持质量的前提下，对图片进行适当压缩以提高加载速度。</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-lightbulb-o text-yellow-500 mt-1 mr-2"></i>
+                            <span><strong>响应式处理：</strong>考虑提供不同尺寸的图片以适应不同屏幕大小的设备。</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-lightbulb-o text-yellow-500 mt-1 mr-2"></i>
+                            <span><strong>文件名规范：</strong>使用有意义的文件名，如product-gk-a8.jpg，便于管理。</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-12 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <p>© 2023 PinSai导热硅脂 - 图片素材需求分析报告</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

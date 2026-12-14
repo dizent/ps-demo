@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PINSAI 品赛 · 上线材料清单（8 项）</title>
+<meta name="description" content="简约版官网预览稿的材料补齐清单：4 项必需、4 项可选，逐项写明去哪里拿到。">
+<style>
+:root{--brand:#C8102E;--ink:#1B1E23;--muted:#6B7280;--faint:#9AA0A8;--line:#E7E8EA;--soft:#F7F7F8}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1080px;margin:0 auto;padding:0 32px}
+header{padding:72px 0 44px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(30px,4vw,44px);font-weight:600;letter-spacing:-.02em;line-height:1.25;margin:0 0 16px}
+header p{color:var(--muted);max-width:660px;margin:0}
+.lead-strong{color:var(--ink);font-weight:600}
+.links{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+.links a{display:inline-flex;align-items:center;padding:9px 18px;border:1px solid var(--line);border-radius:4px;font-size:13px;color:var(--ink)}
+.links a:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.links a.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.bar .count{font-size:13px;color:var(--muted)}
+.bar .count b{color:var(--brand);font-size:16px}
+.bar .actions{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.bar button{padding:8px 16px;border:1px solid var(--line);background:#fff;border-radius:4px;font-size:13px;cursor:pointer;color:var(--ink)}
+.bar button:hover{border-color:var(--brand);color:var(--brand)}
+.group-title{display:flex;align-items:baseline;gap:12px;margin:42px 0 6px}
+.group-title h2{font-size:20px;font-weight:600;margin:0}
+.group-title span{font-size:13px;color:var(--faint)}
+.group-desc{font-size:13px;color:var(--muted);margin:0 0 14px}
+.head,.row{display:grid;grid-template-columns:66px 170px 1fr 54px 56px 190px;gap:16px;align-items:start}
+.head{padding:10px 0;border-bottom:1px solid var(--line);font-size:11px;color:var(--faint);letter-spacing:.04em}
+.row{padding:18px 0;border-bottom:1px solid var(--line);font-size:13px}
+.row.done{background:#FCFCFC}
+.row .id{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--brand);padding-top:2px}
+.row .name b{display:block;font-size:15px;font-weight:600}
+.row .name span{display:block;color:var(--faint);font-size:12px;margin-top:3px}
+.row .src{color:var(--muted)}
+.row .src strong{color:var(--ink);font-weight:600}
+.row .src a{word-break:break-all}
+.must{font-size:11px;padding:2px 7px;border-radius:3px;background:#FBEAEC;color:#9E0C24;display:inline-block}
+.must.opt{background:var(--soft);color:var(--faint)}
+.row .donebox{padding-top:3px}
+.row .donebox input{width:16px;height:16px;accent-color:var(--brand);cursor:pointer}
+.row input.fill{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:4px;font-size:12px;color:var(--ink);outline:none;background:#fff}
+.row input.fill:focus{border-color:var(--brand)}
+footer{padding:40px 0 64px;font-size:12px;color:var(--faint)}
+footer p{margin:5px 0}
+@media(max-width:900px){
+.head{display:none}
+.row{grid-template-columns:1fr;gap:8px;padding:20px 0}
+.row .id{display:inline-block}
+.row .donebox{display:flex;align-items:center;gap:8px}
+.row .donebox:after{content:"标记完成";font-size:12px;color:var(--faint)}
+.bar .actions{margin-left:0}
+}
+@media(max-width:560px){.container{padding:0 20px}header{padding:48px 0 32px}}
+@media print{
+header{padding-top:0}
+.links,.bar .actions,.row .donebox input{display:none}
+.row input.fill{border:0;background:transparent;padding:0}
+.row{break-inside:avoid}
+footer{padding-top:20px}
+}
+</style>
+</head>
+<body>
+
+<header><div class="container">
+<h1>要补的材料，8 项</h1>
+<p><span class="lead-strong">4 项必需，4 项可选。</span>现有的 Logo 和 6 张产品实拍可以先上线，其余资料按需再补。每项都写了去哪儿拿，勾过和填过的内容会存在这台电脑上。</p>
+<div class="links">
+<a class="primary" href="preview.html">查看简约版预览稿 →</a>
+<a href="#required">看必需项</a>
+<a href="#optional">看可选项</a>
+</div>
+</div></header>
+
+<div class="bar"><div class="container" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;width:100%">
+<span class="count">已完成 <b id="cnt">0</b> / 8 &nbsp;·&nbsp; 必需项 <b id="cnt-must">0</b> / 4</span>
+<div class="actions">
+<button id="export">导出 CSV</button>
+<button id="print">打印 / 存 PDF</button>
+<button id="reset">清空填写</button>
+</div>
+</div></div>
+
+<main class="container">
+
+<section id="required">
+<div class="group-title"><h2>必需 · 上线前填好</h2><span>4 项</span></div>
+<p class="group-desc">这几项是对外展示的主体信息与联系方式，需填写真实内容。</p>
+<div class="head"><span>编号</span><span>材料</span><span>去哪里拿到</span><span>必需性</span><span>完成</span><span>填在这里</span></div>
+
+<div class="row" id="M-01">
+<div class="id">M-01</div>
+<div class="name"><b>公司全称</b><span>页脚版权、备案主体</span></div>
+<div class="src">已确认：深圳市品赛工业新材料有限公司。正式上线前仍建议与营业执照及备案主体再核对一次。</div>
+<div><span class="must">必需</span></div>
+<div class="donebox"><input type="checkbox" aria-label="M-01 完成"></div>
+<div><input class="fill" placeholder="粘贴公司全称"></div>
+</div>
+
+<div class="row" id="M-02">
+<div class="id">M-02</div>
+<div class="name"><b>ICP 备案号</b><span>页脚备案展示与链接</span></div>
+<div class="src"><strong>域名服务商备案后台</strong>（阿里云 / 腾讯云 / 华为云等）的备案截图或备案成功短信，找当时的经办记录即可；也可在工信部 <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener">https://beian.miit.gov.cn</a> 按域名查询。页脚需把备案号链接到该网站。</div>
+<div><span class="must">必需</span></div>
+<div class="donebox"><input type="checkbox" aria-label="M-02 完成"></div>
+<div><input class="fill" placeholder="如 粤ICP备…号"></div>
+</div>
+
+<div class="row" id="M-27">
+<div class="id">M-27</div>
+<div class="name"><b>电话与邮箱</b><span>联系我们</span></div>
+<div class="src">已确认：159-8959-9283；www.szpinsai@163.com。预览稿已使用，可再次核对是否为长期对外联系方式。</div>
+<div><span class="must">必需</span></div>
+<div class="donebox"><input type="checkbox" aria-label="M-27 完成"></div>
+<div><input class="fill" placeholder="电话 / 邮箱"></div>
+</div>
+
+<div class="row" id="M-05">
+<div class="id">M-05</div>
+<div class="name"><b>对外展示地址</b><span>联系我们</span></div>
+<div class="src">已确认：深圳市福田区华强北街道荔村社区兰海路桑达工业区407栋103。正式上线前再确认是否完整公开到门牌号。</div>
+<div><span class="must">必需</span></div>
+<div class="donebox"><input type="checkbox" aria-label="M-05 完成"></div>
+<div><input class="fill" placeholder="如 广东 · 深圳"></div>
+</div>
+</section>
+
+<section id="optional">
+<div class="group-title"><h2>可选 · 有空再说</h2><span>4 项</span></div>
+<p class="group-desc">不影响上线，可后续补充。</p>
+<div class="head"><span>编号</span><span>材料</span><span>去哪里拿到</span><span>必需性</span><span>完成</span><span>填在这里</span></div>
+
+<div class="row" id="M-07">
+<div class="id">M-07</div>
+<div class="name"><b>透明底 Logo</b><span>导航与深色背景</span></div>
+<div class="src"><strong>现有 asset/logo.jpg 已可用</strong>（白底导航正好融合）。若以后要做深色页脚或更精致的版式，用设计软件或在线抠图工具去白底，导出透明 PNG 即可，现有 logo 图形不用改。</div>
+<div><span class="must opt">可选</span></div>
+<div class="donebox"><input type="checkbox" aria-label="M-07 完成"></div>
+<div><input class="fill" placeholder="文件路径 / 备注"></div>
+</div>
+
+<div class="row" id="M-09">
+<div class="id">M-09</div>
+<div class="name"><b>白底产品图</b><span>产品画廊</span></div>
+<div class="src"><strong>现有 6 张产品实拍可以先上线</strong>。需要统一画面时，用手机在自然光下重拍一组，或让美工修掉画面上的促销文字即可。</div>
+<div><span class="must opt">可选</span></div>
+<div class="donebox"><input type="checkbox" aria-label="M-09 完成"></div>
+<div><input class="fill" placeholder="文件路径 / 备注"></div>
+</div>
+
+<div class="row" id="M-31">
+<div class="id">M-31</div>
+<div class="name"><b>正式域名</b><span>canonical 与部署</span></div>
+<div class="src"><strong>域名注册商 / 云服务商控制台</strong>确认正式域名，供正式页面部署时配置。预览稿不配置正式网址。使用境内主机或 CDN 需先完成备案（关联 M-02）；没有域名前，静态页面也能先在本地或内网预览。</div>
+<div><span class="must opt">可选</span></div>
+<div class="donebox"><input type="checkbox" aria-label="M-31 完成"></div>
+<div><input class="fill" placeholder="正式域名"></div>
+</div>
+
+<div class="row" id="M-33">
+<div class="id">M-33</div>
+<div class="name"><b>一句话品牌介绍</b><span>首屏产品说明</span></div>
+<div class="src">现有说明已覆盖产品类别，无需另外准备公司简介。如需替换，可参考现有产品目录中的正式品类名称。</div>
+<div><span class="must opt">可选</span></div>
+<div class="donebox"><input type="checkbox" aria-label="M-33 完成"></div>
+<div><input class="fill" placeholder="你的版本"></div>
+</div>
+</section>
+
+</main>
+
+<footer><div class="container">
+<p>上面写的是常见的获取路径，链接均为官方查询 / 办理入口，具体按实际情况办理。</p>
+<p>填写内容只保存在当前浏览器的 localStorage，不会上传。导出 CSV 后可留档，打印即可当交付单使用。</p>
+<p>对应文件：preview.html（本地预览稿）。正式首页保持原样，确认后再合并。</p>
+<p>资料公开核对：GK-A8 SGS 报告注明仅供内部参考，未加入下载入口；信越代理商证明的授权对象是佛山市硅化商贸有限公司，品赛为收件方，未作为品赛资质展示。商标注册证预览沿用原件，外发前可确认是否需要隐藏证载详细地址。</p>
+</div></footer>
+
+<script>
+(function(){
+var KEY='pinsaiSimpleChecklistV1',saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){saved={};}
+var rows=Array.prototype.slice.call(document.querySelectorAll('.row'));
+rows.forEach(function(r){
+  var s=saved[r.id]||{};
+  r.querySelector('.donebox input').checked=!!s.done;
+  r.querySelector('.fill').value=s.value||'';
+  if(s.done){r.classList.add('done');}
+});
+function snapshot(){
+  var out={};
+  rows.forEach(function(r){out[r.id]={done:r.querySelector('.donebox input').checked,value:r.querySelector('.fill').value};});
+  return out;
+}
+function update(){
+  var s=snapshot(),keys=Object.keys(s);
+  var done=keys.filter(function(k){return s[k].done;}).length;
+  var must=rows.filter(function(r){return r.querySelector('.must').textContent==='必需';});
+  var mustDone=must.filter(function(r){return s[r.id].done;}).length;
+  document.getElementById('cnt').textContent=done;
+  document.getElementById('cnt-must').textContent=mustDone;
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(snapshot()));}catch(e){}update();}
+document.querySelector('main').addEventListener('change',function(e){
+  if(e.target.type==='checkbox'){e.target.closest('.row').classList.toggle('done',e.target.checked);}
+  save();
+});
+document.querySelector('main').addEventListener('input',function(e){if(e.target.classList.contains('fill')){save();}});
+function text(el){return (el.textContent||'').replace(/\s+/g,' ').trim();}
+document.getElementById('export').addEventListener('click',function(){
+  var s=snapshot();
+  var head=['编号','必需性','材料','用途','去哪里拿到','已完成','填写值'];
+  var body=rows.map(function(r){
+    var must=r.querySelector('.must').textContent;
+    return [r.id,must,text(r.querySelector('.name b')),text(r.querySelector('.name span')),text(r.querySelector('.src')),s[r.id].done?'是':'否',s[r.id].value||''];
+  });
+  var csv=[head].concat(body).map(function(a){return a.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"';}).join(',');}).join('\r\n');
+  var blob=new Blob(['\uFEFF'+csv],{type:'text/csv;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pinsai-launch-checklist.csv';
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+});
+document.getElementById('print').addEventListener('click',function(){window.print();});
+document.getElementById('reset').addEventListener('click',function(){
+  if(!window.confirm('清空本浏览器中已勾选和填写的内容？此操作不可撤销。'))return;
+  try{localStorage.removeItem(KEY);}catch(e){}
+  rows.forEach(function(r){r.classList.remove('done');r.querySelector('.donebox input').checked=false;r.querySelector('.fill').value='';});
+  update();
+});
+update();
+})();
+</script>
+</body>
+</html>
