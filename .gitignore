@@ -1,0 +1,12 @@
+# 系统与工具生成文件
+.DS_Store
+*.genie
+.workbuddy/
+output/
+preview-release/.workbuddy/
+
+# 敏感资质文件（不公开、不入库）
+# SGS 检测报告：报告条款注明「未经书面许可不可部分复制」「仅供内部参考」
+resources/*SGS*
+# 信越授权证明：被授权主体为佛山市硅化商贸有限公司，非品赛；含第三方公章与个人签名
+resources/SSCG26-173*

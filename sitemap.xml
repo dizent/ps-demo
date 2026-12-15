@@ -3,7 +3,7 @@
     <!-- 主页 -->
     <url>
         <loc>https://www.pinsai.com/index.html</loc>
-        <lastmod>2025-01-01</lastmod>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
@@ -11,7 +11,7 @@
     <!-- 隐私政策页面 -->
     <url>
         <loc>https://www.pinsai.com/privacy-policy.html</loc>
-        <lastmod>2025-01-01</lastmod>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -19,7 +19,7 @@
     <!-- 使用条款页面 -->
     <url>
         <loc>https://www.pinsai.com/terms-of-service.html</loc>
-        <lastmod>2025-01-01</lastmod>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -27,7 +27,7 @@
     <!-- 网站地图页面 -->
     <url>
         <loc>https://www.pinsai.com/sitemap.html</loc>
-        <lastmod>2025-01-01</lastmod>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -35,39 +35,47 @@
     <!-- 产品中心锚点 -->
     <url>
         <loc>https://www.pinsai.com/index.html#products</loc>
-        <lastmod>2025-01-01</lastmod>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
-    <!-- 技术优势锚点 -->
+    <!-- 选型指南锚点 -->
     <url>
-        <loc>https://www.pinsai.com/index.html#technology</loc>
-        <lastmod>2025-01-01</lastmod>
+        <loc>https://www.pinsai.com/index.html#guide</loc>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
-    <!-- 应用领域锚点 -->
+    <!-- 品牌资讯锚点 -->
     <url>
-        <loc>https://www.pinsai.com/index.html#applications</loc>
-        <lastmod>2025-01-01</lastmod>
+        <loc>https://www.pinsai.com/index.html#news</loc>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
-    <!-- 关于我们锚点 -->
+    <!-- 合作伙伴锚点 -->
     <url>
-        <loc>https://www.pinsai.com/index.html#company</loc>
-        <lastmod>2025-01-01</lastmod>
+        <loc>https://www.pinsai.com/index.html#partners</loc>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
+    </url>
+    
+    <!-- 资质文件锚点 -->
+    <url>
+        <loc>https://www.pinsai.com/index.html#documents</loc>
+        <lastmod>2026-12-15</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
     </url>
     
     <!-- 联系我们锚点 -->
     <url>
         <loc>https://www.pinsai.com/index.html#contact</loc>
-        <lastmod>2025-01-01</lastmod>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
